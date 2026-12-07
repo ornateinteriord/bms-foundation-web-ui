@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "deploy": "npx --yes wrangler deploy",
     "clean": "rimraf dist && npm cache clean --force"
   },
   "dependencies": {
